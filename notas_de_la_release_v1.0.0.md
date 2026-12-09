@@ -1,4 +1,4 @@
-## WyzShorts v1.1.0
+## WyzShorts v1.0.0
 
 **Novedades**
 - Interfaz nueva con barra lateral y pestañas: Crear, Voces y textos, Miniaturas, Resultado, Asistente IA y Plan Pro.
@@ -11,7 +11,7 @@
 
 ---
 
-## WyzShorts v1.1.0 (English)
+## WyzShorts v1.0.0 (English)
 
 **What's new**
 - New tabbed interface with a sidebar: Create, Voices and texts, Thumbnails, Result, AI Assistant, and Pro Plan.
